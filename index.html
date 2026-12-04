@@ -8,13 +8,14 @@
 			name="description"
 			content="Build your knowledge with a focused, customizable trivia quiz."
 		/>
+		<link rel="icon" type="image/png" href="./static/icon.png" />
 		<title>Gecomtech | Quiz Game</title>
 		<link rel="stylesheet" href="css/index.css" />
 	</head>
 	<body class="home-page">
 		<header class="site-header home-header">
-			<a class="brand" href="index.html" aria-label="Gecomtech home">
-				<span class="brand-mark" aria-hidden="true">G</span>
+			<a class="brand" aria-label="Gecomtech home">
+				<img src="./static/logo.png" alt="Gecomtech" />
 				<span>GECOMTECH <span class="brand-divider">/</span> TRIVIA</span>
 			</a>
 		</header>
@@ -32,7 +33,12 @@
 			</section>
 			<aside class="home-rail" aria-labelledby="activityTitle">
 				<p class="rail-heading" id="activityTitle">YOUR ACTIVITY</p>
-				<p class="activity-summary" id="activitySummary" role="status" aria-live="polite">
+				<p
+					class="activity-summary"
+					id="activitySummary"
+					role="status"
+					aria-live="polite"
+				>
 					Loading your saved rounds…
 				</p>
 				<div class="in-progress" id="resumeRound" hidden>
@@ -42,7 +48,11 @@
 						Resume round <span aria-hidden="true">&rarr;</span>
 					</a>
 				</div>
-				<ol class="recent-list" id="recentRounds" aria-label="Recent completed rounds"></ol>
+				<ol
+					class="recent-list"
+					id="recentRounds"
+					aria-label="Recent completed rounds"
+				></ol>
 				<p class="rail-note">Your round history is saved in this browser.</p>
 			</aside>
 		</main>
