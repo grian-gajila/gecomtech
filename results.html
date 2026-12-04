@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
@@ -10,8 +10,8 @@
 	</head>
 	<body>
 		<header class="site-header">
-			<a class="brand" href="index.html">
-				<span class="brand-mark" aria-hidden="true">G</span>
+			<a class="brand" aria-label="Gecomtech home">
+				<img src="./static/logo.png" alt="Gecomtech" />
 				<span>GECOMTECH <span class="brand-divider">/</span> TRIVIA</span>
 			</a>
 			<a class="text-link" href="selection.html">New quiz</a>
@@ -27,7 +27,9 @@
 				</div>
 				<p class="result-message" id="funny"></p>
 				<div class="results-actions">
-					<a id="playAgain" class="primary-button" href="selection.html">Play another round</a>
+					<a id="playAgain" class="primary-button" href="selection.html"
+						>Play another round</a
+					>
 				</div>
 			</section>
 			<section class="results-review" aria-labelledby="reviewTitle">
@@ -46,7 +48,9 @@
 						Review answers
 					</button>
 				</div>
-				<p class="review-description">Compare your response with the correct answer for each question.</p>
+				<p class="review-description">
+					Compare your response with the correct answer for each question.
+				</p>
 				<div class="full-results" id="fullResults" hidden>
 					<div class="table-scroll">
 						<table class="results-table">
